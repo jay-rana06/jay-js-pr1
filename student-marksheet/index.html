@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Student Marksheet</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", sans-serif;
+        }
+
+        body {
+            background: #eef1f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .marksheet {
+            background: #ffffff;
+            width: 800px;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Header */
+        .header {
+            text-align: center;
+            border-bottom: 2px solid #2c3e50;
+            padding-bottom: 15px;
+            margin-bottom: 25px;
+        }
+
+        .header h1 {
+            color: #2c3e50;
+            font-size: 28px;
+            letter-spacing: 1px;
+        }
+
+        .header p {
+            color: #7f8c8d;
+            font-size: 14px;
+            margin-top: 5px;
+        }
+
+        /* Student Info */
+        .student-info {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            margin-bottom: 25px;
+        }
+
+        .info-box {
+            background: #f8f9fb;
+            padding: 12px 15px;
+            border-radius: 6px;
+            border-left: 4px solid #2c3e50;
+        }
+
+        .info-box span {
+            font-weight: 600;
+            color: #2c3e50;
+        }
+
+        /* Table */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 25px;
+        }
+
+        table thead {
+            background: #2c3e50;
+            color: #ffffff;
+        }
+
+        table th,
+        table td {
+            padding: 12px;
+            text-align: center;
+            font-size: 14px;
+        }
+
+        table tbody tr:nth-child(even) {
+            background: #f2f4f8;
+        }
+
+        table tbody tr:hover {
+            background: #e8ecf3;
+        }
+
+        /* Result Section */
+        .result {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #f8f9fb;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        .result-box {
+            text-align: center;
+            flex: 1;
+        }
+
+        .result-box h3 {
+            color: #2c3e50;
+            font-size: 16px;
+        }
+
+        .result-box p {
+            font-size: 18px;
+            font-weight: bold;
+            margin-top: 5px;
+            color: #27ae60;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 12px;
+            color: #7f8c8d;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="marksheet">
+
+        <!-- Header -->
+        <div class="header">
+            <h1>Student Marksheet</h1>
+            <p>Academic Year 2024 – 2025</p>
+        </div>
+
+        <!-- Student Info -->
+        <div class="student-info">
+            <div class="info-box"><span>Name:</span> <span-1 id="name">jay rana</span-1></div>
+            <div class="info-box"><span>Roll No:</span> <span-1 id="no">62</span-1></div>
+            <div class="info-box"><span>Class:</span> B.com Semester 2</div>
+            <div class="info-box"><span>Institute:</span> Red & White Education</div>
+        </div>
+
+        <!-- Marks Table (Grade Removed) -->
+        <table>
+            <thead>
+                <tr>
+                    <th>Subject</th>
+                    <th>Max Marks</th>
+                    <th>Marks Obtained</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Web Development</td>
+                    <td>100</td>
+                    <td id="sub1">85</td>
+                </tr>
+                <tr>
+                    <td>English</td>
+                    <td>100</td>
+                    <td id="sub2">78</td>
+                </tr>
+                <tr>
+                    <td>Evs</td>
+                    <td>100</td>
+                    <td id="sub3">88</td>
+                </tr>
+                <tr>
+                    <td>Tvs</td>
+                    <td>100</td>
+                    <td id="sub4">81</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <!-- Result -->
+        <div class="result">
+            <div class="result-box">
+                <h3>Total Marks</h3>
+                <p><span id="total">332</span> / 400</p>
+            </div>
+            <div class="result-box">
+                <h3>Percentage</h3>
+                <p id="percentage">83%</p>
+            </div>
+            <div class="result-box">
+                <h3>Overall Grade</h3>
+                <p id="grade">A</p>
+            </div>
+            <div class="result-box">
+                <h3>Result</h3>
+                <p id="result">PASS</p>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            © 2025 Red & White Education Pvt. Ltd.
+        </div>
+
+    </div>
+
+    <script src="./js/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,26 @@
+<script>
+
+    let a = parseInt(prompt(`Enter First Number`));
+    let b = parseInt(prompt(`Enter Second Number`));
+
+    let choice = parseInt(prompt(`1 for Sum\n 2 for Sub\n 3 for Mul\n 4 for Div\n Enter Your Choice`));
+
+    switch(choice){
+        case 1:
+            console.log(parseInt(prompt(`Sum is `,a+b)));
+            break;
+        case 2:
+            console.log(parseInt(prompt(`Sub is `,a-b)));
+            break;
+        case 3:
+            console.log(parseInt(prompt(`mul is `,a*b)));
+            break;
+        case 4:
+            console.log(parseInt(prompt(`Div is `,a/b)));
+            break;
+        default:
+            console.log(parseInt(prompt(`Invalid Choice`)));
+            break;
+    }
+
+</script>
